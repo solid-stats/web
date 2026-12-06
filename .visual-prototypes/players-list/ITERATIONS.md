@@ -1,5 +1,19 @@
 # Players List Iterations
 
+## Figma UIKit Segmented Control V1
+
+- Date: 2026-12-06. Accepted the [Segmented control](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=201-442)
+  design in UIKit. The `SG`, `Mace`, and `SM` specimen uses one shared frame
+  and nested segments. Segments hug their labels and maintain a 44 × 44 px
+  minimum target. The group grows with multiline labels.
+- Selection uses a subtle cyan tint and a 1 px cyan outline aligned with
+  the shared frame. Focus visible adds the standard 2 px cyan outline with
+  a 2 px offset around the group. Selection changes without animation.
+  Hover and Pressed are separate segment states.
+- The matrix shows edge and middle selections, group focus, and segment
+  interaction states. The matrix and both master sets share one panel.
+  The temporary comparison boards were removed after component-level approval.
+
 ## Figma UIKit Select V1
 
 - Date: 2026-11-18. [Select](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=121-160)
