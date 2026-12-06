@@ -1,5 +1,18 @@
 # Players List Iterations
 
+## Figma UIKit Tooltip V1
+
+- Accepted the [Tooltip panel](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=222-406)
+  on 2026-12-06. It shows Closed, Hover, and Focus visible with linked Button
+  instances. Keyboard focus keeps the standard cyan offset ring on the Button.
+- The [Tooltip component](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=222-436)
+  uses `surface-2`, `border-2`, `text-primary`, and the `sm` elevation style.
+  Its editable text sets the width up to the wrapping limit. The multiline
+  specimen shows the resulting height growth.
+- The panel illustrates the visual design. Ark UI's Tooltip opens on hover
+  or keyboard focus. Touch activation for any Players explanation remains a
+  page-design decision. [Ark UI Tooltip](https://ark-ui.com/docs/components/tooltip)
+
 ## Figma UIKit Segmented Control V1
 
 - Date: 2026-12-06. Accepted the [Segmented control](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=201-442)
