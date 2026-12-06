@@ -1,5 +1,22 @@
 # Players List Iterations
 
+## Figma UIKit Table V1
+
+- Accepted the [Table panel](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=238-425)
+  on 2026-12-06. It contains composable header, row, and cell parts for a
+  native table backed by TanStack Table. Rows show Default and Hover.
+  Interactive cells and sortable headers own their keyboard focus.
+- Sortable headers use a Lucide double chevron for available sorting and a
+  single arrow for the applied direction. The soft press treatment retains
+  the hover foreground and changes the background from `surface-3` to
+  `surface-2`. Focus visible uses the shared cyan offset ring.
+- Loaded and Loading examples share column tracks and row geometry. The
+  loading example keeps the applied sort visible and shows body skeletons.
+  One outer border contains the rounded header and body fills, with
+  separators at the header boundary and between rows.
+- The temporary sort-indicator comparison was removed after approval.
+  Players-specific sorting and compact rows are recorded in the [brief](BRIEF.md).
+
 ## Figma UIKit Tooltip V1
 
 - Accepted the [Tooltip panel](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=222-406)

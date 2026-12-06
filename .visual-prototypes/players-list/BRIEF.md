@@ -147,6 +147,14 @@ breakpoint hides the active sort metric, switch to Score descending. The user
 accepted that the player order changes; browser-owned scroll anchoring still
 applies. Visibility does not make every metric sortable or add API sort types.
 
+Use sortable headers on desktop and a separate sort control on mobile.
+The ranking starts at Score descending and sorts by one metric at a time.
+Choosing a different metric starts in descending order. Repeating the
+action on the same metric toggles ascending and descending. In TanStack
+Table, disable multi-sort and sort removal. During a sort request, keep the
+applied sort in the header and show skeleton rows in the body until the
+updated order arrives.
+
 Decision sources: drawer_frontend_decisions_b3f5802681e8959b3762be75 and
 drawer_frontend_decisions_8683374ef10efafc4f8093a2. These are product decisions;
 the wireframe uses illustrative values and does not assert API completeness.
@@ -183,6 +191,13 @@ right-aligned directly below Score, per the 2026-11-17 mobile correction.
 Mobile supporting metric groups hug content and use space-between.
 Mobile F1.3 left-aligns Games with player identity and right-aligns kills,
 deaths and K/D. The user accepted this 360px wireframe structure on 2026-11-17.
+The 360px version remains a native table. Each player occupies two rows.
+The first contains rank, identity, weekly history, and Score. Rank spans
+both rows. A single cell in the second row spans the other three columns
+and contains the four labeled metrics. Associate that cell with the player
+header and verify the reading order with VoiceOver and TalkBack during
+implementation.
+
 Tablet T1 proposes a single table row with right-aligned numeric columns.
 Score is a persistently underlined text action. Remove the repeated
 "Ур. N/4" labels. The separate "Уровни Score" legend was removed in v7:
