@@ -1,5 +1,42 @@
 # Players List Iterations
 
+## Figma Players Hi-Fi V1
+
+- Date 2026-12-07. Ready for visual review. The page uses linked UIKit
+  Button, Search field, Select, Segmented control and Table instances.
+  Player rows and their weekly charts use local Players components.
+- Populated layouts cover [360 px][players-360], [768 px][players-768],
+  [1024 px][players-1024], [1280 px][players-1280],
+  [1920 px][players-1920] and [2560 px][players-2560].
+  The six agreed wireframes remain on the Players page.
+- At 360 px, the four supporting metrics occupy a second line inside each
+  player row. At 360 and 768 px, sorting uses a separate Select that hugs
+  its label and icon. From the 1024 px specimen, sorting appears in the
+  table header.
+- The weekly charts show 4, 4, 6, 16, 16 and 16 weeks in order of viewport
+  width. The 1024 px specimen uses six weeks to keep all summary columns
+  and 125 px for player identity with the UIKit headers.
+  The 1920 and 2560 px specimens use the existing 1440 px content-cap trial.
+- The [360 px loading view][players-loading-360] keeps the sort control visible.
+  The [1280 px loading view][players-loading-1280] keeps the applied sort in
+  the sticky header. In both, skeletons share the loaded row heights and
+  align to the same header.
+- Inspected Figma renders for all eight specimens. Checked linked
+  component sources, table tracks, long nicknames, numeric limits and fonts.
+- `Score ↓` is the agreed design fixture. The [server-2 player sort
+  whitelist][player-sort-api], checked 2026-12-07, supports `kills`, `name`
+  and `teamkills`. It defaults to `kills`.
+
+[players-360]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=51-3137
+[players-768]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=51-3176
+[players-1024]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=51-3211
+[players-1280]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=51-3246
+[players-1920]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=51-3281
+[players-2560]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=51-3316
+[players-loading-360]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=267-4172
+[players-loading-1280]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=267-4233
+[player-sort-api]: https://github.com/solid-stats/server-2/blob/98c2898a3957e63d32ad8edf4d34761c3409fa1a/src/modules/public-stats/routes/pagination/sort.ts
+
 ## Figma UIKit Table V1
 
 - Accepted the [Table panel](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=238-425)
