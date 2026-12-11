@@ -2,6 +2,10 @@
 
 ## Figma App Header Navigation
 
+- Accepted on 2026-12-11. The [Navigation section][players-app-navigation]
+  brings together the app header, desktop and mobile navigation, logo, and
+  language menu. Removed both temporary navigation comparisons and verified
+  that the Players instances still resolve to their original main components.
 - On 2026-12-11, applied the agreed desktop header layout. Overview,
   Players, Squads, and Replays form a compact group beside the brand.
   The language control stays on the right. The current section uses a cyan
@@ -21,6 +25,7 @@
   Visually inspected the 360 px and 768 px headers and the open menu.
   These are visual design states.
 
+[players-app-navigation]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=287-918
 [players-app-logo]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=282-591
 [players-app-language]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=282-702
 [players-app-menu]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=284-4688
