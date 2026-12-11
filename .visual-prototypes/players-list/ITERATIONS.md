@@ -1,5 +1,25 @@
 # Players List Iterations
 
+## Figma Shared Components
+
+- On 2026-12-11, moved the application header, mobile navigation, and
+  weekly Score chart into the [Shared Components page][players-shared].
+  They are local components available in Assets throughout the Figma file.
+- [App header][players-shared-header] has Mobile, Desktop, and Wide layouts
+  and exposes the nested UIKit language button. The desktop layouts and
+  [Mobile navigation][players-shared-nav] let instances select the active route.
+- [Weekly Score][players-shared-score] has 4-, 6-, and 16-week variants.
+  Bars fill the available width with 4 px gaps. The chart is nested in
+  the Players ranking row components, which stay on the Players page.
+- Verified the new instance links on all eight design screens and checked
+  the weekly bars in all 42 populated ranking rows. The mobile and desktop
+  renders retain the existing layout.
+
+[players-shared]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=274-3580
+[players-shared-header]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=276-649
+[players-shared-nav]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=276-674
+[players-shared-score]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=276-717
+
 ## Figma Players Hi-Fi V1
 
 - Date 2026-12-07. Ready for visual review. The page uses linked UIKit
