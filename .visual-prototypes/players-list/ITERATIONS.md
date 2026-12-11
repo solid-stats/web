@@ -1,5 +1,31 @@
 # Players List Iterations
 
+## Figma App Header Navigation
+
+- On 2026-12-11, applied the agreed desktop header layout. Overview,
+  Players, Squads, and Replays form a compact group beside the brand.
+  The language control stays on the right. The current section uses a cyan
+  label and a separate line underneath. The agreed hover treatment
+  brightens the label. The agreed keyboard focus treatment uses the shared
+  UIKit ring.
+- Added four linked Lucide icons to the desktop links at 18 px. The
+  768 px header fits all four links with the new wordmark and language control.
+- The [Solid Stats logo][players-app-logo] pairs the name in Exo 2 with
+  the three-bar mark from the [GitHub organization][ss-github-org].
+- The [Language switcher][players-app-language] uses UIKit Select parts.
+  Its trigger shows RU or EN. The menu uses the language names Русский and
+  English with a check mark for the current language. The
+  [open specimen][players-app-menu] shows the menu
+  aligned with the right edge of its trigger.
+- Verified the propagated header instances on all eight Players screens.
+  Visually inspected the 360 px and 768 px headers and the open menu.
+  These are visual design states.
+
+[players-app-logo]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=282-591
+[players-app-language]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=282-702
+[players-app-menu]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=284-4688
+[ss-github-org]: https://github.com/solid-stats
+
 ## Figma Shared Components
 
 - On 2026-12-11, moved the application header, mobile navigation, and
