@@ -1,5 +1,20 @@
 # Players List Iterations
 
+## Figma Weekly Score Levels And Desktop Hover
+
+- On 2026-12-11, assigned linked bar variants to the 4-, 6-, and 16-week
+  charts in [Weekly Score charts][weekly-score-charts]. The four level colors
+  use `loss`, `text-muted`, `win`, and `primary` in ascending order.
+  The chart values and level assignments are fixtures.
+- [Desktop hover][weekly-score-hover] highlights the hovered bar with a
+  1 px outline. The linked UIKit Tooltip shows the week range, weekly Score
+  and level name, so the exact level is available in text.
+- Verified the four bound colors, bar geometry and chart linkage in all 42
+  populated Players rows.
+
+[weekly-score-charts]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-924
+[weekly-score-hover]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-4744
+
 ## Figma App Header Navigation
 
 - Accepted on 2026-12-11. The [Navigation section][players-app-navigation]
