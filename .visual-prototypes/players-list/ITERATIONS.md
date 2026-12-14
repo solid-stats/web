@@ -2,15 +2,24 @@
 
 ## Figma Weekly Score Levels And Desktop Hover
 
-- On 2026-12-11, assigned linked bar variants to the 4-, 6-, and 16-week
-  charts in [Weekly Score charts][weekly-score-charts]. The four level colors
-  use `loss`, `text-muted`, `win`, and `primary` in ascending order.
-  The chart values and level assignments are fixtures.
-- [Desktop hover][weekly-score-hover] highlights the hovered bar with a
-  1 px outline. The linked UIKit Tooltip shows the week range, weekly Score
-  and level name, so the exact level is available in text.
-- Verified the four bound colors, bar geometry and chart linkage in all 42
-  populated Players rows.
+- The 2026-12-11 draft used muted text gray for normal scores, which looked
+  like a missing result. The revised [Weekly Score charts][weekly-score-charts]
+  use coral (`chart-5`), amber (`chart-3`), green (`chart-2`) and cyan
+  (`chart-1`) in ascending order. The 4-, 6- and 16-week charts share the
+  same bar variants. Values and level assignments are illustrative.
+- The [desktop hover example][weekly-score-hover] keeps the tenth bar at
+  full opacity and dims the other results to 68%. This replaces the white
+  outline. The linked UIKit Tooltip shows the week range, Score and level.
+  The fourth slot is empty to illustrate a missing week between two
+  normal scores. This example leaves data handling open.
+- Verified the four bound colors and bar geometry in all 42 populated
+  Players rows. The palette is under review. The comparison in Shared
+  Components uses the same three sample rows for the current palette,
+  a blue-to-cyan scale and a four-hue scale with blue for normal scores.
+- The user preferred the blue-to-turquoise direction and wanted more
+  separation between levels. The A+ study uses four distinct colors
+  (`#5274DF`, `#339FFA`, `#20C9D6`, `#83FFE0`) and keeps surrounding bars
+  at 82% opacity during hover. These are comparison values pending review.
 
 [weekly-score-charts]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-924
 [weekly-score-hover]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-4744
