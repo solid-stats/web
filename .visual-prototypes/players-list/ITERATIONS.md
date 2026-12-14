@@ -21,6 +21,13 @@
 
 ## Figma App Header Navigation
 
+- On 2026-12-14, the user approved extending the header background and
+  bottom divider to the viewport edges. On the [1920 px][players-1920]
+  and [2560 px][players-2560] layouts, the brand, links, and language control
+  stay inside a centered 1440 px container aligned with the page content.
+- The header has a single bottom divider. Mobile navigation has a single
+  top divider. Verified all eight headers and both mobile navigation
+  instances still link to their original main components.
 - Accepted on 2026-12-11. The [Navigation section][players-app-navigation]
   brings together the app header, desktop and mobile navigation, logo, and
   language menu. Removed both temporary navigation comparisons and verified
