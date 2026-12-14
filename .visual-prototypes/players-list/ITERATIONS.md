@@ -24,7 +24,8 @@
 - On 2026-12-14, grouped the six populated boards in [Players / Screens]
   and the two sorting-loading boards in [Players / Loading states].
 - The local components section groups the active ranking rows, skeletons,
-  and metric. Earlier hi-fi components have a separate section.
+  and metric. Removed the earlier hi-fi section, its nine row and header
+  masters, and the six hidden table copies that referenced them.
 - Removed the six wireframe boards, their review note, and the 13 masters
   used only by the wireframes. All eight current boards kept their Figma
   IDs and their linked table and navigation masters.
