@@ -28,6 +28,8 @@
 - At 360 px and 1280 px, Players shows empty search, empty period, and load
   error below the loading board of the same width. Each uses Feedback in
   the Table body. The search, period, and sorting controls stay visible.
+- The empty and error bodies size to the message and action. The table
+  adds 16 px above and below Feedback at 360 px and 24 px at 1280 px.
 
 [shared-feedback]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=331-940
 
