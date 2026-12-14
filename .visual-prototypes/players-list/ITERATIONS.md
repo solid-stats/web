@@ -19,6 +19,18 @@
 [weekly-score-charts]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-924
 [weekly-score-hover]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-4744
 
+## Figma Feedback And Players States
+
+- On 2026-12-14, added [Feedback][shared-feedback] to Shared Components.
+  Empty and Error use Lucide icons, an editable title, optional description,
+  and an optional UIKit Button. The component takes its background from
+  its host. The Shared Components examples use the standard page background.
+- At 360 px and 1280 px, Players shows empty search, empty period, and load
+  error below the loading board of the same width. Each uses Feedback in
+  the Table body. The search, period, and sorting controls stay visible.
+
+[shared-feedback]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=331-940
+
 ## Figma Players Canvas Organization
 
 - On 2026-12-14, arranged the six populated boards in [RU] in one row by

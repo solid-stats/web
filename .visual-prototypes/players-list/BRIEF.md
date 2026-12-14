@@ -8,7 +8,8 @@ dynamics before opening a profile.
 ## Current Figma Design
 
 - [RU][players-ru] contains six populated layouts from 360 px to 2560 px.
-  The 360 px and 1280 px loading layouts sit below their populated matches.
+  The 360 px and 1280 px columns include loading, empty search, empty
+  period, and load error below the populated view of the same width.
 - [Components][players-components] contains the ranking
   rows, skeletons, and metric. The wireframe boards and their dedicated
   components were removed on 2026-12-14.
