@@ -1,29 +1,40 @@
-# Players List Wireframe Brief
+# Players List Brief
 
 ## Job
 
 Help a public visitor find a player, scan the ranking, and notice recent Score
 dynamics before opening a profile.
 
-## Current Pass — Figma Responsive Trial
+## Current Figma Design
+
+- [Players screens][players-screens] contains six populated layouts from
+  360 px to 2560 px. [Players loading states][players-loading] contains the
+  360 px and 1280 px sorting-loading layouts.
+- The [local components][players-components] section contains the ranking
+  rows, skeletons, and metric. The wireframe boards and their dedicated
+  components were removed on 2026-12-14.
+
+[players-screens]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4622
+[players-loading]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4623
+[players-components]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=56-2692
+
+## Previous Figma Wireframe Trial
 
 - On 2026-11-17 the user authorized a bounded, human-guided Figma trial and
   explicitly limited the first iteration to mobile, then requested tablet.
   Production work remains
   excluded. The earlier Penpot process is historical for this trial.
-- Target: [Web App / Players](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=13-10).
-  The user accepted the 360px mobile wireframe structure and requested keeping
-  only that mobile specimen. Frame `13:10` is now 360px wide; no 390px specimen
-  remains. This is not acceptance of hi-fi, states or the whole page.
-- [T1, 768px](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=22-167):
-  core plus Bounty, teamkills and vehicle kills, four weeks and 130px identity.
-- [D1, 1024px](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=29-299):
-  full summary, thirteen weeks and 135px identity.
-- [D2, 1280px](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=34-565):
-  full summary, sixteen weeks and 355px identity.
-- Current proposal: [D3, 1920px](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=35-783).
-  Local 1440px content-cap trial with 240px side gutters, 499px identity
-  and sixteen bars in 252px. Global DESIGN.md container remains 1760px.
+- The user accepted the 360px mobile wireframe structure at former frame
+  `13:10` and requested keeping only that mobile specimen. Approval covered
+  the wireframe structure.
+- T1 at 768px, former frame `22:167`, added Bounty, teamkills and vehicle
+  kills to the core layout and used four weeks and 130px identity.
+- D1 at 1024px, former frame `29:299`, showed the full summary, thirteen
+  weeks and 135px identity.
+- D2 at 1280px, former frame `34:565`, showed the full summary, sixteen
+  weeks and 355px identity.
+- D3 at 1920px, former frame `35:783`, tried a local 1440px content cap with
+  240px side gutters, 499px identity and sixteen bars in 252px.
 - The user accepted earlier 360/768/1024/1280 structures, then explicitly
   applied common sizing rules to all tables. The revised specimens above
   implement that correction; their updated density/visibility awaits review.

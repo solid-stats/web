@@ -19,6 +19,19 @@
 [weekly-score-charts]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-924
 [weekly-score-hover]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-4744
 
+## Figma Players Canvas Organization
+
+- On 2026-12-14, grouped the six populated boards in [Players / Screens]
+  and the two sorting-loading boards in [Players / Loading states].
+- The local components section groups the active ranking rows, skeletons,
+  and metric. Earlier hi-fi components have a separate section.
+- Removed the six wireframe boards, their review note, and the 13 masters
+  used only by the wireframes. All eight current boards kept their Figma
+  IDs and their linked table and navigation masters.
+
+[Players / Screens]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4622
+[Players / Loading states]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4623
+
 ## Figma Page Layout
 
 - On 2026-12-14, applied the common [page padding](../../DESIGN.md#page-layout)
@@ -95,7 +108,6 @@
 - Populated layouts cover [360 px][players-360], [768 px][players-768],
   [1024 px][players-1024], [1280 px][players-1280],
   [1920 px][players-1920] and [2560 px][players-2560].
-  The six agreed wireframes remain on the Players page.
 - At 360 px, the four supporting metrics occupy a second line inside each
   player row. At 360 and 768 px, sorting uses a separate Select that hugs
   its label and icon. From the 1024 px specimen, sorting appears in the
@@ -349,8 +361,8 @@
 - Date: 2026-11-17. User accepted 1280 with lgtm and requested the next size.
   Proceeded to the next primary review width, 1920px; 1536 remains an
   intermediate token breakpoint, not a separately approved specimen.
-- [1920px proposal](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=35-783):
-  frame `35:783`, 1920 by 798px. Header and content use Fill with maxWidth
+- The 1920px proposal used former frame `35:783`, 1920 by 798px.
+  Header and content use Fill with maxWidth
   1760 and centered parent alignment, producing equal 80px side gutters.
 - Desktop row/header masters: `35:10` / `35:44`. Full summary, 16px gaps,
   wider numeric tracks, 408px identity and 312px history. Sixteen bars retain
@@ -367,8 +379,8 @@
 - Date: 2026-11-17. User said lgtm after the column-order changes and requested
   the next size. Marked the 1024px structure accepted; exact breakpoint
   thresholds, hi-fi and remaining states are still outside this acceptance.
-- [1280px proposal](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=34-565):
-  frame `34:565`, 1280 by 798px. New wide-row/header masters `34:10` / `34:44`.
+- The 1280px proposal used former frame `34:565`, 1280 by 798px.
+  New wide-row/header masters `34:10` / `34:44`.
   Full metrics and sixteen-week charts are unchanged. Distribute extra width
   into 12px column gaps, wider numeric tracks and a 260px identity column.
 - Compared all six rows against 1024: all text and bar heights match, each
@@ -412,8 +424,8 @@
 - Date: 2026-11-17. User said lgtm and requested the next size. Recorded
   acceptance of the current smaller wireframe structures, not hi-fi, all
   states, runtime behavior or exact breakpoint thresholds.
-- [1024px proposal](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=29-299):
-  frame `29:299`, 1024 by 812px. Full SG summary adds deaths from teamkills
+- The 1024px proposal used former frame `29:299`, 1024 by 812px.
+  Full SG summary adds deaths from teamkills
   and vehicles destroyed; history reaches sixteen individual weeks.
 - New full-row main `28:10` and header `28:44` derive from the tablet family.
   All six rows are linked instances; thirteen header tracks match every row.
@@ -481,8 +493,8 @@
   tablet next. Retained only the 360px mobile specimen, frame `13:10`, renamed
   to mark accepted structure. Hi-fi, remaining states and the entire page are
   not accepted by this checkpoint.
-- [Tablet T1](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=22-167):
-  Players page `0:1`, frame `22:167`, 768 by 812px. Six rows reuse the mobile
+- Tablet T1 used former frame `22:167` on the Players page `0:1`, 768 by
+  812px. Six rows reuse the mobile
   identities and core figures. Navigation and controls use horizontal flow.
 - Proposed table includes core metrics, Bounty, teamkills, kills from vehicles
   and four weekly bars. Vehicles destroyed and deaths from teamkills are the
@@ -546,8 +558,8 @@
 
 - Date: 2026-11-17. User authorized Figma and then narrowed the first pass to
   mobile only. Existing UIKit and Players pages were empty on inspection.
-- Artifact: [Players F1](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=13-10),
-  page `0:1`, frame `13:10`, final 390 by 1130px. No desktop frame was created.
+- Players F1 used former frame `13:10` on page `0:1`, 390 by 1130px.
+  No desktop frame was created.
 - Rough grayscale composition: title and period, snapshot age, player search,
   SG/Mace/SM and sorting, six sample rows, continuation status and navigation.
   Weekly history precedes Score; games, kills, deaths and K/D sit below identity.
