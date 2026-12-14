@@ -98,6 +98,11 @@
   The [1280 px loading view][players-loading-1280] keeps the applied sort in
   the sticky header. In both, skeletons share the loaded row heights and
   align to the same header.
+- On 2026-12-14, aligned the loading rows with the populated table tracks
+  and line heights. The 360 px layout uses 112 px rows and the 1280 px layout
+  uses 64 px rows. Placeholders suggest typical values, with a rank the width
+  of `100` and nickname bars of 96 px and 112 px respectively. The next-batch
+  status appears below populated rows. This check covers Figma geometry.
 - Inspected Figma renders for all eight specimens. Checked linked
   component sources, table tracks, long nicknames, numeric limits and fonts.
 - `Score ↓` is the agreed design fixture. The [server-2 player sort
