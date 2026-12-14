@@ -7,14 +7,14 @@ dynamics before opening a profile.
 
 ## Current Figma Design
 
-- [RU][players-ru] contains six populated layouts from 360 px to 2560 px.
-  The 360 px and 1280 px columns include loading, empty search, empty
-  period, and load error below the populated view of the same width.
-- [Components][players-components] contains the ranking
-  rows, skeletons, and metric. The wireframe boards and their dedicated
-  components were removed on 2026-12-14.
+- [RU][players-ru] and [EN][players-en] each contain six populated layouts
+  from 360 px to 2560 px. At 360 px and 1280 px, loading, empty search,
+  empty period, and load error sit below the populated view in the same column.
+- [Components][players-components] sits below EN and supplies the ranking
+  rows, skeletons, and metric to both locale sections.
 
 [players-ru]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4622
+[players-en]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=338-3814
 [players-components]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=56-2692
 
 ## Previous Figma Wireframe Trial

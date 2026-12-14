@@ -1,5 +1,22 @@
 # Players List Iterations
 
+## Figma Players English Locale
+
+- On 2026-12-14, added [EN][players-en] with 14 boards. The six populated
+  widths follow RU. At 360 px and 1280 px, compare the populated view with
+  loading, empty search, empty period, and load error in the same column.
+- Localized navigation, filters, table labels, loading status, feedback,
+  and decimal separators. Retained fixture data and the long-name overflow
+  cases. Both locales share linked Figma components.
+- Per the user's instruction, moved the single Components section below EN.
+  The existing ranking row, skeleton, and metric masters kept their IDs.
+- Checked all 14 board pairs, instance counts, localized labels, and the
+  EN language-switcher variant. Rendered all five 360 px states and checked
+  heading and controls fit at 768, 1024, and 1280 px.
+- Ready for design review.
+
+[players-en]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=338-3814
+
 ## Figma Weekly Score Levels And Desktop Hover
 
 - Accepted the revised A+ palette on 2026-12-14. Blue distinguishes a
