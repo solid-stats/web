@@ -55,6 +55,12 @@ colors:
   chart-5: "#FF8A5B"
   grid-line: "rgba(255, 255, 255, 0.06)"
 
+  # ---- Weekly Score levels (ascending) ----
+  score-below-normal: "#5274DF"
+  score-normal: "#339FFA"
+  score-good: "#08B7CD"
+  score-excellent: "#A0FFDA"
+
 typography:
   fontFamilies:
     display: "'Exo 2', system-ui, sans-serif"
@@ -400,6 +406,16 @@ components:
     fontVariantNumeric: tabular-nums
     textAlign: right
 
+  # ---- Weekly Score bars ----
+  weekly-score-below-normal:
+    backgroundColor: "{colors.score-below-normal}"
+  weekly-score-normal:
+    backgroundColor: "{colors.score-normal}"
+  weekly-score-good:
+    backgroundColor: "{colors.score-good}"
+  weekly-score-excellent:
+    backgroundColor: "{colors.score-excellent}"
+
   # ---- Stat tile (hero + mini-stat grid) ----
   stat-tile:
     backgroundColor: "{colors.surface-1}"
@@ -611,6 +627,10 @@ Green / red / amber / blue carry the palette range so the UI is never one-note. 
 Data-viz ramp (`chart-1…5` + `grid-line`) is for sparklines and microcharts; `chart-1`/`chart-2`
 reuse cyan/green so charts stay on-brand. Use `grid-line` (`rgba(255,255,255,.06)`) for axes, never
 a hard border.
+
+Weekly Score bars use a dedicated four-level scale. On desktop, hovering
+over a bar keeps it at full opacity and dims the others to 70%. The tooltip
+identifies the week, Score and level in text.
 
 ## Typography
 

@@ -58,6 +58,10 @@
   --color-chart-4: #B58BFF;
   --color-chart-5: #FF8A5B;
   --color-grid-line: rgba(255, 255, 255, 0.06);
+  --color-score-below-normal: #5274DF;
+  --color-score-normal: #339FFA;
+  --color-score-good: #08B7CD;
+  --color-score-excellent: #A0FFDA;
 
   /* Font families */
   --font-display: 'Exo 2', system-ui, sans-serif;

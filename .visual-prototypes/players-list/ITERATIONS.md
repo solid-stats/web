@@ -2,26 +2,19 @@
 
 ## Figma Weekly Score Levels And Desktop Hover
 
-- The 2026-12-11 draft used muted text gray for normal scores, which looked
-  like a missing result. The revised [Weekly Score charts][weekly-score-charts]
-  use coral (`chart-5`), amber (`chart-3`), green (`chart-2`) and cyan
-  (`chart-1`) in ascending order. The 4-, 6- and 16-week charts share the
-  same bar variants. Values and level assignments are illustrative.
-- The [desktop hover example][weekly-score-hover] keeps the tenth bar at
-  full opacity and dims the other results to 68%. This replaces the white
-  outline. The linked UIKit Tooltip shows the week range, Score and level.
-  The fourth slot is empty to illustrate a missing week between two
-  normal scores. This example leaves data handling open.
-- Verified the four bound colors and bar geometry in all 42 populated
-  Players rows. The palette is under review. The comparison in Shared
-  Components uses the same three sample rows for the current palette,
-  a blue-to-cyan scale and a four-hue scale with blue for normal scores.
-- The user preferred the blue-to-turquoise direction and wanted more
-  separation between levels. After the first A+ review, the top pair
-  moved further apart in hue and brightness. The four samples now run
-  from `#5274DF` through `#339FFA` and `#08B7CD` to `#A0FFDA`.
-  Surrounding bars use 82% opacity during hover. These are comparison
-  values pending review.
+- Accepted the revised A+ palette on 2026-12-14. Blue distinguishes a
+  normal score from a missing week. The lighter mint makes excellent
+  scores easier to distinguish from good scores on narrow bars.
+- The 4-, 6- and 16-week [Weekly Score charts][weekly-score-charts] share
+  four bar variants. In ascending order they use `score-below-normal`,
+  `score-normal`, `score-good` and `score-excellent` from
+  [DESIGN.md](../../DESIGN.md). Values and level assignments are illustrative.
+- In the [desktop hover example][weekly-score-hover], week ten stays at
+  full opacity while the other results dim to 70%. The UIKit Tooltip shows
+  the week range, Score and level. The fourth slot illustrates a missing
+  week between two normal scores.
+- Verified the bindings and bar dimensions in all 42 populated Players rows
+  across six widths. Removed the temporary palette comparison.
 
 [weekly-score-charts]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-924
 [weekly-score-hover]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-4744
