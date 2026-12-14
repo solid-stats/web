@@ -629,7 +629,7 @@ reuse cyan/green so charts stay on-brand. Use `grid-line` (`rgba(255,255,255,.06
 a hard border.
 
 Weekly Score bars use a dedicated four-level scale. On desktop, hovering
-over a bar keeps it at full opacity and dims the others to 70%. The tooltip
+over a bar keeps it at full opacity and dims the others to 60%. The tooltip
 identifies the week, Score and level in text.
 
 ## Typography

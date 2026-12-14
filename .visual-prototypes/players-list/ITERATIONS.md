@@ -10,7 +10,7 @@
   `score-normal`, `score-good` and `score-excellent` from
   [DESIGN.md](../../DESIGN.md). Values and level assignments are illustrative.
 - In the [desktop hover example][weekly-score-hover], week ten stays at
-  full opacity while the other results dim to 70%. The UIKit Tooltip shows
+  full opacity while the other results dim to 60%. The UIKit Tooltip shows
   the week range, Score and level. The fourth slot illustrates a missing
   week between two normal scores.
 - Verified the bindings and bar dimensions in all 42 populated Players rows
