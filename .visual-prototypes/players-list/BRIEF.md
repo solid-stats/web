@@ -7,15 +7,13 @@ dynamics before opening a profile.
 
 ## Current Figma Design
 
-- [Players screens][players-screens] contains six populated layouts from
-  360 px to 2560 px. [Players loading states][players-loading] contains the
-  360 px and 1280 px sorting-loading layouts.
-- The [local components][players-components] section contains the ranking
+- [RU][players-ru] contains six populated layouts from 360 px to 2560 px.
+  The 360 px and 1280 px loading layouts sit below their populated matches.
+- [Components][players-components] contains the ranking
   rows, skeletons, and metric. The wireframe boards and their dedicated
   components were removed on 2026-12-14.
 
-[players-screens]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4622
-[players-loading]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4623
+[players-ru]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4622
 [players-components]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=56-2692
 
 ## Previous Figma Wireframe Trial

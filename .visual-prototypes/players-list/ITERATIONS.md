@@ -21,18 +21,18 @@
 
 ## Figma Players Canvas Organization
 
-- On 2026-12-14, arranged the six populated boards in [Players / Screens]
-  in one row by ascending viewport width. The two sorting-loading boards
-  are grouped in [Players / Loading states] below the main row.
-- The local components section groups the active ranking rows, skeletons,
+- On 2026-12-14, arranged the six populated boards in [RU] in one row by
+  ascending viewport width. Each sorting-loading board sits below the
+  populated board of the same width. Board titles use the width and state.
+  The future EN section can use the same structure.
+- The Components section groups the active ranking rows, skeletons,
   and metric. Removed the earlier hi-fi section, its nine row and header
   masters, and the six hidden table copies that referenced them.
 - Removed the six wireframe boards, their review note, and the 13 masters
   used only by the wireframes. All eight current boards kept their Figma
   IDs and their linked table and navigation masters.
 
-[Players / Screens]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4622
-[Players / Loading states]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4623
+[RU]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=321-4622
 
 ## Figma Page Layout
 
@@ -221,7 +221,7 @@
   has the SolidStats token collections, typography and effect styles. Lucide
   is a connected external library. Wireframe controls and player-specific
   row, metric and header masters live in
-  [Players / Local components](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=56-2692).
+  [Components](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=56-2692).
 - [Button](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=60-2)
   has Primary, Secondary and Ghost across five states. It hugs content, with
   a 44 × 44 px minimum target and 16 px horizontal padding. The matrix and
