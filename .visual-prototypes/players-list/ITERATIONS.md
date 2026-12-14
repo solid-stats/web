@@ -21,8 +21,9 @@
 
 ## Figma Players Canvas Organization
 
-- On 2026-12-14, grouped the six populated boards in [Players / Screens]
-  and the two sorting-loading boards in [Players / Loading states].
+- On 2026-12-14, arranged the six populated boards in [Players / Screens]
+  in one row by ascending viewport width. The two sorting-loading boards
+  are grouped in [Players / Loading states] below the main row.
 - The local components section groups the active ranking rows, skeletons,
   and metric. Removed the earlier hi-fi section, its nine row and header
   masters, and the six hidden table copies that referenced them.
@@ -128,9 +129,10 @@
   status appears below populated rows. This check covers Figma geometry.
 - Inspected Figma renders for all eight specimens. Checked linked
   component sources, table tracks, long nicknames, numeric limits and fonts.
-- `Score ↓` is the agreed design fixture. The [server-2 player sort
-  whitelist][player-sort-api], checked 2026-12-07, supports `kills`, `name`
-  and `teamkills`. It defaults to `kills`.
+- The Russian fixture displays `Счёт` in the table header and `Счёт ↓` in
+  the separate sort control, including during loading. The
+  [server-2 player sort whitelist][player-sort-api], checked 2026-12-07,
+  supports `kills`, `name` and `teamkills`. It defaults to `kills`.
 
 [players-360]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=51-3137
 [players-768]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=51-3176
