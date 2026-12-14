@@ -17,9 +17,11 @@
   Components uses the same three sample rows for the current palette,
   a blue-to-cyan scale and a four-hue scale with blue for normal scores.
 - The user preferred the blue-to-turquoise direction and wanted more
-  separation between levels. The A+ study uses four distinct colors
-  (`#5274DF`, `#339FFA`, `#20C9D6`, `#83FFE0`) and keeps surrounding bars
-  at 82% opacity during hover. These are comparison values pending review.
+  separation between levels. After the first A+ review, the top pair
+  moved further apart in hue and brightness. The four samples now run
+  from `#5274DF` through `#339FFA` and `#08B7CD` to `#A0FFDA`.
+  Surrounding bars use 82% opacity during hover. These are comparison
+  values pending review.
 
 [weekly-score-charts]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-924
 [weekly-score-hover]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-4744
