@@ -146,6 +146,8 @@
 
 ## Figma UIKit Segmented Control V1
 
+- On 2026-12-14, switched the shared group frame to `border-1` to
+  match the adjacent Players controls.
 - Date: 2026-12-06. Accepted the [Segmented control](https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=201-442)
   design in UIKit. The `SG`, `Mace`, and `SM` specimen uses one shared frame
   and nested segments. Segments hug their labels and maintain a 44 × 44 px
