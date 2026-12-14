@@ -677,6 +677,11 @@ experiment; it does not change the global 1760px container token.
 
 - **Spacing** uses **Tailwind's stock 4px scale** — no custom keys. `p-0.5`=2px, `p-1`=4px, `p-2`=8px,
   `p-4`=16px, `p-6`=24px, `p-8`=32px. Dense defaults: 8/12/16 dominate; 24/32 separate major regions.
+- **Page padding.** Use a minimum horizontal inset and a vertical inset of 16px
+  below 768px and 24px from 768px up. Measure the vertical inset from the
+  navigation divider or the page edge. Navigation surfaces reach the viewport
+  edges. Align the header brand and language control with the left and right
+  edges of the page's main content container, including at its width cap.
 - **Two containers.** `container` (data/page) = **1760px ceiling, fluid below** then centers — tables,
   leaderboards, stat grids, profiles spend the width. `container-prose` = **720px** — reading content
   (request flows, moderation comments, about/help), capped for line length. This **replaces** the

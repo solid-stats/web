@@ -19,6 +19,16 @@
 [weekly-score-charts]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-924
 [weekly-score-hover]: https://www.figma.com/design/WVIdd6Mz4aSU1IhuZAx5c6/Web-App?node-id=293-4744
 
+## Figma Page Layout
+
+- On 2026-12-14, applied the common [page padding](../../DESIGN.md#page-layout)
+  to the six populated Players screens and both sorting-loading screens.
+- At 360 px the page content has 16 px above and below it. From 768 px the
+  vertical padding is 24 px and the minimum horizontal padding is 24 px.
+- On the 1920 and 2560 px screens, the brand and language control align
+  with the edges of the centered 1440 px Players content. Measured the
+  spacing and alignment on all eight screens.
+
 ## Figma App Header Navigation
 
 - On 2026-12-14, the user approved extending the header background and
